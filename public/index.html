@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Greeting App</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #4facfe, #00f2fe);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    text-align:center;
+    width:300px;
+}
+
+h2{
+    margin-bottom:15px;
+    color:#333;
+}
+
+input{
+    padding:10px;
+    width:100%;
+    border:1px solid #ccc;
+    border-radius:5px;
+    margin-top:10px;
+    font-size:14px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#4facfe;
+}
+
+button{
+    margin-top:20px;
+    padding:10px;
+    width:100%;
+    border:none;
+    background:#4facfe;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+button:hover{
+    background:#2f8df7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+<h2>Enter Name</h2>
+
+<form action="/welcome" method="GET">
+<input type="text" name="username" placeholder="Enter name" required>
+<button type="submit">Get Greeting</button>
+</form>
+
+</div>
+
+</body>
+</html>
